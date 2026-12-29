@@ -1,0 +1,7 @@
+fonttools
+skia-pathops
+shapely
+numpy
+scipy
+uharfbuzz
+Pillow
